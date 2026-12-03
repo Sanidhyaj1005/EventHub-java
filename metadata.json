@@ -1,0 +1,8 @@
+{
+  "name": "Remix EventPulse - Online Event Management Platform",
+  "description": "Role-based event management system for organizers, attendees, and administrators with ticketing, approvals, and real-time activity tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
